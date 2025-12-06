@@ -35,10 +35,10 @@ Like the original FireTide, the UI standard has changed from FTPR to ACUX, hopin
 You can also visit the new [official website](https://AngelCrystal-code.mysxl.cn) to view
 
 About Aurora Angel
---
-Like the original FireTide, the UI standard has changed from FTPR to ACUX, hoping it will become better
+--  
+Like the original FireTide and Angel Crystal, the developer has become THEARCWORLD, and we hope it will turn out even better.  
 
-You can also visit the new [official website](https://AngelCrystal-code.mysxl.cn) to view
+This project currently doesn’t have an official website, but it is managed by THEARCWORLD and can be downloaded from cloud storage.
 
 ----
 
