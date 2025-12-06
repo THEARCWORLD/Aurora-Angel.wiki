@@ -11,7 +11,7 @@
 ### 链接
 
 - Aurora Angel
-[构建](https://github.com/THEARCWORLD/Aurora-Angel/tree/open_v1_main/HTML/)|[开发人员](./Developer)
+[构建](https://github.com/THEARCWORLD/Aurora-Angel/tree/main/HTML)|[开发人员](./Developer)
 
 - AngelCrystal
 [构建](https://github.com/TheronVaux/Angelcrystal-webUI/tree/open_v1_main/HTML/build)|[开发人员](https://github.com/TheronVaux/Angelcrystal-webUI/wiki/Developer)
