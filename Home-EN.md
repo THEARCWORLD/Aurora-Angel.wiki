@@ -11,7 +11,7 @@ Welcome to Aurora Angel wiki!!!
 ### Link
 
 - Aurora Angel
-[Build](https://github.com/THEARCWORLD/Aurora-Angel/tree/open_v1_main/HTML/)|[Developer](./Developer)
+[Build](https://github.com/THEARCWORLD/Aurora-Angel/tree/main/HTML/)|[Developer](./Developer)
 
 - AngelCrystal
 [Build](https://github.com/TheronVaux/Angelcrystal-webUI/tree/open_v1_main/HTML/build)|[Developer](https://github.com/TheronVaux/Angelcrystal-webUI/wiki/Developer)
