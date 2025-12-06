@@ -10,4 +10,5 @@ Master
   * [particles](https://github.com/THEARCWORLD/Aurora-Angel/blob/main/Master/js/particles.js)
   * [terminal](https://github.com/THEARCWORLD/Aurora-Angel/blob/main/Master/js/terminal.js)
   * [utils](https://github.com/THEARCWORLD/Aurora-Angel/blob/main/Master/js/utils.js)
-* [Index]()
+* [Index](https://github.com/THEARCWORLD/Aurora-Angel/blob/main/Master/index.html)
+* [README](https://github.com/THEARCWORLD/Aurora-Angel/blob/main/Master/README.md)
