@@ -1,0 +1,70 @@
+<h1 align="center">Angel Crystal</h1>
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![GitHub Stars](https://img.shields.io/github/stars/TheronVaux/Angelcrystal-webUI?style=social)](https://github.com/TheronVaux/Angelcrystal-webUI/stargazers)
+
+Welcome to Angelcrystal wiki!!!
+### Language
+
+[中文](./Home) | English
+
+### Link
+
+- AngelCrystal
+[build](https://github.com/TheronVaux/Angelcrystal-webUI/tree/open_v1_main/HTML/build)|[Developer](./Developer)
+
+- FireTide
+[build](https://github.com/TimonDessauQwQ/FireTide/tree/77617ae38ceaab5cc06c276e808d5e65243cc138/html)|[Developer](https://github.com/TimonDessauQwQ/FireTide/wiki/%E5%BC%80%E5%8F%91%E4%BA%BA%E5%91%98%E5%90%8D%E5%8D%95)
+
+----
+
+About FireTide
+--
+Although this project is no longer maintained, you can still access it, and you can now refer to it to the developer TheronVaux
+
+You can download it from [Cloud Disk](https://www.123865.com/s/YNr5Vv-aHebd) or visit the project [Repository](https://github.com/TimonDessauQwQ/FireTide)
+
+About AngelCrystal
+--
+Like the original FireTide, the UI standard has changed from FTPR to ACUX, hoping it will become better
+
+You can also visit the new [official website](https://AngelCrystal-code.mysxl.cn) to view
+
+----
+
+### Introduction
+
+> The cause was that I saw a nice UI on a website, and I thought I wanted to create a WebUI that looked equally good, so I contacted my friend [TimonDessau](https://github.com/TimonDessauQwQ) to develop this project together. Later, we had some disagreements, and my friend was kicked out of the development team by the manager CRGMxhzzzzzZ, who also took FireTide. This led to the creation of this new project, Angel Crystal WebUI
+
+### Screenshot
+![IMG_20251007_134833](https://github.com/user-attachments/assets/7572e816-88bf-476f-81ed-74bb9a152773)
+
+----
+
+### Installation tutorial
+
+You'll need a browser and then get the build code.
+
+[Sample code](./code)
+
+Alternatively, you can get the HTML file directly from the Release.
+
+### Instructions for use
+
+1. Open it in your browser and experience it immediately
+2. Can be edited using the HTML editor
+3. After modification, you can upload 
+
+Tip: You can download it from a [cloud disk](https://www.123865.com/s/YNr5Vv-nMebd)
+
+----
+
+### Get involved
+
+1. Fork the repository
+2. Create a new Feat_xxx branch
+3. Submit the code
+4. Create a new [pull request](https://github.com/TheronVaux/Angelcrystal-webUI/pulls)
+5. Join the [café](https://qm.qq.com/q/E8br7S2R22) technical exchange
+6. Join the review
+# By THERON_VAUX
