@@ -14,7 +14,7 @@
 [构建](https://github.com/THEARCWORLD/Aurora-Angel/tree/open_v1_main/HTML/)|[开发人员](./Developer)
 
 - AngelCrystal
-[构建](https://github.com/TheronVaux/Angelcrystal-webUI/tree/open_v1_main/HTML/build)|[开发人员](./Developer)
+[构建](https://github.com/TheronVaux/Angelcrystal-webUI/tree/open_v1_main/HTML/build)|[开发人员](https://github.com/TheronVaux/Angelcrystal-webUI/wiki/Developer)
 
 - FireTide
 [构建](https://github.com/TimonDessauQwQ/FireTide/tree/main/html)|[开发人员](https://github.com/TimonDessauQwQ/FireTide/wiki/%E5%BC%80%E5%8F%91%E4%BA%BA%E5%91%98%E5%90%8D%E5%8D%95)
