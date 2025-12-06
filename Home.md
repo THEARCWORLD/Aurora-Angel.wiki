@@ -73,7 +73,7 @@
 1.  Fork 本仓库
 2.  新建 Feat_xxx 分支
 3.  提交代码
-4.  新建 [Pull Request](https://github.com/TheronVaux/Angelcrystal-webUI/pulls)
+4.  新建 [Pull Request](https://github.com/THEARCWORLD/Aurora-Angel/pulls)
 5.  提出问题及议题
 6.  加入[咖啡厅](https://qm.qq.com/q/YJNT1Ii5i2)技术交流
 # By THEARCWORLD
