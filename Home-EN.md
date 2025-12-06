@@ -10,8 +10,12 @@ Welcome to Angelcrystal wiki!!!
 
 ### Link
 
+- Aurora Angel
+[Build](https://github.com/THEARCWORLD/Aurora-Angel/tree/open_v1_main/HTML/)|[Developer](./Developer)
+
 - AngelCrystal
-[build](https://github.com/TheronVaux/Angelcrystal-webUI/tree/open_v1_main/HTML/build)|[Developer](./Developer)
+[Build](https://github.com/TheronVaux/Angelcrystal-webUI/tree/open_v1_main/HTML/build)|[Developer](https://github.com/TheronVaux/Angelcrystal-webUI/wiki/Developer)
+
 
 - FireTide
 [build](https://github.com/TimonDessauQwQ/FireTide/tree/77617ae38ceaab5cc06c276e808d5e65243cc138/html)|[Developer](https://github.com/TimonDessauQwQ/FireTide/wiki/%E5%BC%80%E5%8F%91%E4%BA%BA%E5%91%98%E5%90%8D%E5%8D%95)
@@ -30,6 +34,12 @@ Like the original FireTide, the UI standard has changed from FTPR to ACUX, hopin
 
 You can also visit the new [official website](https://AngelCrystal-code.mysxl.cn) to view
 
+About Aurora Angel
+--
+Like the original FireTide, the UI standard has changed from FTPR to ACUX, hoping it will become better
+
+You can also visit the new [official website](https://AngelCrystal-code.mysxl.cn) to view
+
 ----
 
 ### Introduction
@@ -37,7 +47,7 @@ You can also visit the new [official website](https://AngelCrystal-code.mysxl.cn
 > The cause was that I saw a nice UI on a website, and I thought I wanted to create a WebUI that looked equally good, so I contacted my friend [TimonDessau](https://github.com/TimonDessauQwQ) to develop this project together. Later, we had some disagreements, and my friend was kicked out of the development team by the manager CRGMxhzzzzzZ, who also took FireTide. This led to the creation of this new project, Angel Crystal WebUI
 
 ### Screenshot
-![IMG_20251007_134833](https://github.com/user-attachments/assets/7572e816-88bf-476f-81ed-74bb9a152773)
+<img width="1383" height="744" alt="image" src="https://github.com/user-attachments/assets/bf7ac703-0b29-4db4-a90d-ee0f8ccf5e97" />
 
 ----
 
@@ -55,7 +65,7 @@ Alternatively, you can get the HTML file directly from the Release.
 2. Can be edited using the HTML editor
 3. After modification, you can upload 
 
-Tip: You can download it from a [cloud disk](https://www.123865.com/s/YNr5Vv-nMebd)
+Tip: You can download it from a [cloud disk](https://www.123865.com/s/YNr5Vv-EBtbd)
 
 ----
 
@@ -67,4 +77,4 @@ Tip: You can download it from a [cloud disk](https://www.123865.com/s/YNr5Vv-nMe
 4. Create a new [pull request](https://github.com/TheronVaux/Angelcrystal-webUI/pulls)
 5. Join the [café](https://qm.qq.com/q/E8br7S2R22) technical exchange
 6. Join the review
-# By THERON_VAUX
+# By THEARCWORLD
