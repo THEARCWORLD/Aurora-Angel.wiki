@@ -1,9 +1,9 @@
-<h1 align="center">Angel Crystal</h1>
+<h1 align="center">Aurora Angel</h1>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![GitHub Stars](https://img.shields.io/github/stars/TheronVaux/Angelcrystal-webUI?style=social)](https://github.com/TheronVaux/Angelcrystal-webUI/stargazers)
+[![GitHub Stars](https://img.shields.io/github/stars/THEARCWORLD/Aurora-Angel?style=social)](https://github.com/THEARCWORLD/Aurora-Angel/stargazers)
 
-Welcome to Angelcrystal wiki!!!
+Welcome to Aurora Angel wiki!!!
 ### Language
 
 [中文](./Home) | English
@@ -32,7 +32,7 @@ About AngelCrystal
 --
 Like the original FireTide, the UI standard has changed from FTPR to ACUX, hoping it will become better
 
-You can also visit the new [official website](https://AngelCrystal-code.mysxl.cn) to view
+You can also visit the [official website](https://AngelCrystal-code.mysxl.cn) to view
 
 About Aurora Angel
 --  
@@ -44,7 +44,8 @@ This project currently doesn’t have an official website, but it is managed by 
 
 ### Introduction
 
-> The cause was that I saw a nice UI on a website, and I thought I wanted to create a WebUI that looked equally good, so I contacted my friend [TimonDessau](https://github.com/TimonDessauQwQ) to develop this project together. Later, we had some disagreements, and my friend was kicked out of the development team by the manager CRGMxhzzzzzZ, who also took FireTide. This led to the creation of this new project, Angel Crystal WebUI
+> The reason was that I saw a nice UI on a website, and I thought I wanted to create a web UI that looks just as good. Later, I contacted my friend [TimonDessau](https://github.com/TimonDessauQwQ) to develop this project together. 
+> Later, we had some disputes in certain areas, and my friend was kicked out of the development team by the administrator CRGMxhzzzzzZ, taking FireTide with him. Afterwards, Aurora-Angel was created because we couldn't recover the account.
 
 ### Screenshot
 <img width="1383" height="744" alt="image" src="https://github.com/user-attachments/assets/bf7ac703-0b29-4db4-a90d-ee0f8ccf5e97" />
@@ -75,6 +76,6 @@ Tip: You can download it from a [cloud disk](https://www.123865.com/s/YNr5Vv-EBt
 2. Create a new Feat_xxx branch
 3. Submit the code
 4. Create a new [pull request](https://github.com/TheronVaux/Angelcrystal-webUI/pulls)
-5. Join the [café](https://qm.qq.com/q/E8br7S2R22) technical exchange
+5. Join the [café](https://qm.qq.com/q/7gPJUWQiu4) technical exchange
 6. Join the review
 # By THEARCWORLD
