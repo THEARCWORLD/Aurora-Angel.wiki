@@ -1,9 +1,9 @@
-<h1 align="center">Angel Crystal</h1>
+<h1 align="center">Aurora Angel</h1>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![GitHub Stars](https://img.shields.io/github/stars/TheronVaux/Angelcrystal-webUI?style=social)](https://github.com/TheronVaux/Angelcrystal-webUI/stargazers)
 
-欢迎来到Angelcrystal的Wiki
+欢迎来到Aurora Angel的Wiki
 ### 语言
 
 中文 | [English](./Home-EN)
@@ -35,7 +35,7 @@
 
 关于Aurora Angel
 --
-和原版FireTide一样，UI标准从FTPR变为ACUX，期待它会变得跟好吧
+和原版FireTide和Angel crystal一样，开发者变成THEARCWORLD，期待它会变得跟好吧
 
 该项目目前没有官网，但由THEARCWORLD接管，可在[网盘](https://www.123865.com/s/YNr5Vv-EBtbd)里下载
 
